@@ -1,0 +1,233 @@
+{
+  "photos": [
+    {
+      "source": "03228D5D-12E7-47E2-A4B3-A856E4415439.jpeg",
+      "output": "photo-01.jpg",
+      "width": 1800,
+      "height": 2400,
+      "convertedFromHeic": false,
+      "sizeKB": 645
+    },
+    {
+      "source": "06CE519F-E246-4513-A0A1-424C806C09D8.jpeg",
+      "output": "photo-02.jpg",
+      "width": 1800,
+      "height": 2400,
+      "convertedFromHeic": false,
+      "sizeKB": 749
+    },
+    {
+      "source": "18C0738E-3038-4C42-BD32-E2A7D5E34E7D.jpeg",
+      "output": "photo-03.jpg",
+      "width": 1800,
+      "height": 2400,
+      "convertedFromHeic": false,
+      "sizeKB": 972
+    },
+    {
+      "source": "20220812_152916340_iOS.jpg",
+      "output": "photo-04.jpg",
+      "width": 2400,
+      "height": 1800,
+      "convertedFromHeic": false,
+      "sizeKB": 892
+    },
+    {
+      "source": "20230407_181750.jpg",
+      "output": "photo-05.jpg",
+      "width": 1800,
+      "height": 2400,
+      "convertedFromHeic": false,
+      "sizeKB": 632
+    },
+    {
+      "source": "20230429_045346 1.jpg",
+      "output": "photo-06.jpg",
+      "width": 1350,
+      "height": 2400,
+      "convertedFromHeic": false,
+      "sizeKB": 377
+    },
+    {
+      "source": "20230429_163423 1.jpg",
+      "output": "photo-07.jpg",
+      "width": 2400,
+      "height": 1350,
+      "convertedFromHeic": false,
+      "sizeKB": 990
+    },
+    {
+      "source": "20230430_142258.jpg",
+      "output": "photo-08.jpg",
+      "width": 1350,
+      "height": 2400,
+      "convertedFromHeic": false,
+      "sizeKB": 616
+    },
+    {
+      "source": "20230701_212931.jpg",
+      "output": "photo-09.jpg",
+      "width": 1800,
+      "height": 2400,
+      "convertedFromHeic": false,
+      "sizeKB": 564
+    },
+    {
+      "source": "20230701_212943.jpg",
+      "output": "photo-10.jpg",
+      "width": 1800,
+      "height": 2400,
+      "convertedFromHeic": false,
+      "sizeKB": 595
+    },
+    {
+      "source": "20240115_154905.jpg",
+      "output": "photo-11.jpg",
+      "width": 2400,
+      "height": 1800,
+      "convertedFromHeic": false,
+      "sizeKB": 1025
+    },
+    {
+      "source": "20240413_145204.jpg",
+      "output": "photo-12.jpg",
+      "width": 1800,
+      "height": 2400,
+      "convertedFromHeic": false,
+      "sizeKB": 546
+    },
+    {
+      "source": "20240731_162414[1].jpg",
+      "output": "photo-13.jpg",
+      "width": 1800,
+      "height": 2400,
+      "convertedFromHeic": false,
+      "sizeKB": 843
+    },
+    {
+      "source": "20250305_060318942_iOS_1.jpg",
+      "output": "photo-14.jpg",
+      "width": 1345,
+      "height": 2400,
+      "convertedFromHeic": false,
+      "sizeKB": 886
+    },
+    {
+      "source": "20250305_213149.jpg",
+      "output": "photo-15.jpg",
+      "width": 1351,
+      "height": 2400,
+      "convertedFromHeic": false,
+      "sizeKB": 711
+    },
+    {
+      "source": "20250305_213235(1).jpg",
+      "output": "photo-16.jpg",
+      "width": 1351,
+      "height": 2400,
+      "convertedFromHeic": false,
+      "sizeKB": 482
+    },
+    {
+      "source": "20251020_133936859_iOS[1].jpg",
+      "output": "photo-17.jpg",
+      "width": 1800,
+      "height": 2400,
+      "convertedFromHeic": false,
+      "sizeKB": 725
+    },
+    {
+      "source": "20251020_134504212_iOS[1].jpg",
+      "output": "photo-18.jpg",
+      "width": 1800,
+      "height": 2400,
+      "convertedFromHeic": false,
+      "sizeKB": 499
+    },
+    {
+      "source": "20251020_140838271_iOS[1].jpg",
+      "output": "photo-19.jpg",
+      "width": 1800,
+      "height": 2400,
+      "convertedFromHeic": false,
+      "sizeKB": 501
+    },
+    {
+      "source": "3R5A2620.JPG",
+      "output": "photo-20.jpg",
+      "width": 2400,
+      "height": 1600,
+      "convertedFromHeic": false,
+      "sizeKB": 495
+    },
+    {
+      "source": "DSC_0452.JPG",
+      "output": "photo-21.jpg",
+      "width": 2400,
+      "height": 1600,
+      "convertedFromHeic": false,
+      "sizeKB": 494
+    },
+    {
+      "source": "DSC_0466.JPG",
+      "output": "photo-22.jpg",
+      "width": 2400,
+      "height": 1600,
+      "convertedFromHeic": false,
+      "sizeKB": 418
+    },
+    {
+      "source": "IMG-20211213-WA0010.jpg",
+      "output": "photo-23.jpg",
+      "width": 1200,
+      "height": 1600,
+      "convertedFromHeic": false,
+      "sizeKB": 214
+    },
+    {
+      "source": "IMG-20231112-WA0095.jpg",
+      "output": "photo-24.jpg",
+      "width": 1350,
+      "height": 2400,
+      "convertedFromHeic": false,
+      "sizeKB": 413
+    },
+    {
+      "source": "IMG-20240325-WA0071.jpg",
+      "output": "photo-25.jpg",
+      "width": 1350,
+      "height": 2400,
+      "convertedFromHeic": false,
+      "sizeKB": 627
+    },
+    {
+      "source": "IMG_20240402_154130_848.jpg",
+      "output": "photo-26.jpg",
+      "width": 960,
+      "height": 1280,
+      "convertedFromHeic": false,
+      "sizeKB": 193
+    },
+    {
+      "source": "WhatsApp Image 2026-12-10 at 1.52.35 AM (1).jpeg",
+      "output": "photo-27.jpg",
+      "width": 900,
+      "height": 1600,
+      "convertedFromHeic": false,
+      "sizeKB": 257
+    },
+    {
+      "source": "WhatsApp Image 2026-12-10 at 1.52.35 AM.jpeg",
+      "output": "photo-28.jpg",
+      "width": 900,
+      "height": 1600,
+      "convertedFromHeic": false,
+      "sizeKB": 222
+    }
+  ],
+  "audio": [],
+  "unsupported": [],
+  "errors": [],
+  "heroSource": "DSC_0452.JPG",
+  "audioNote": "No audio file found in images/. Place one at public/assets/audio/anniversary-music.mp3 to enable music; the site works perfectly without it."
+}

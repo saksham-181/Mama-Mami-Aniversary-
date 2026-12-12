@@ -1,0 +1,25 @@
+{
+  "name": "the-foreververse",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "The Foreververse — a cinematic anniversary experience for Mama & Mami.",
+  "scripts": {
+    "dev": "vite",
+    "validate-media": "node scripts/validate_media.mjs",
+    "prebuild": "npm run validate-media",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "framer-motion": "^11.15.0",
+    "lucide-react": "^0.460.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^7.1.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.0",
+    "vite": "^6.0.0"
+  }
+}
